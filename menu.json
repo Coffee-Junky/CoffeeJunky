@@ -1,0 +1,31 @@
+{
+  "categories": [
+    {
+      "name": "Espresso bar",
+      "items": [
+        { "name": "Espresso", "description": "Double shot, house blend", "price": "" },
+        { "name": "Flat white", "description": "Silky microfoam, double ristretto", "price": "" },
+        { "name": "Cappuccino", "description": "Equal parts espresso, milk, foam", "price": "" },
+        { "name": "Junky Latte", "description": "House signature, extra shot", "price": "" }
+      ]
+    },
+    {
+      "name": "Slow & cold",
+      "items": [
+        { "name": "Pour-over", "description": "Single origin, rotating", "price": "" },
+        { "name": "Cold brew", "description": "Steeped 18 hours", "price": "" },
+        { "name": "Iced latte", "description": "Over ice, any milk", "price": "" },
+        { "name": "Affogato", "description": "Espresso over vanilla gelato", "price": "" }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "items": [
+        { "name": "Butter croissant", "description": "Baked fresh every morning", "price": "" },
+        { "name": "Banana bread", "description": "Warm, with salted butter", "price": "" },
+        { "name": "Cinnamon roll", "description": "Brown sugar glaze", "price": "" },
+        { "name": "Beans to go", "description": "250 g bag, ask for grind", "price": "" }
+      ]
+    }
+  ]
+}
